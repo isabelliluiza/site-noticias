@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Portal Rosa News</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>📰 Rosa News</h1>
+    <p>Informação com estilo</p>
+  </header>
+
+  <!-- MENU + PESQUISA -->
+  <nav class="menu">
+    <div class="links">
+      <a href="#">Início</a>
+      <a href="#">Brasil</a>
+      <a href="#">Educação</a>
+      <a href="#">Tecnologia</a>
+      <a href="#">Entretenimento</a>
+    </div>
+
+    <div class="busca">
+      <input type="text" placeholder="Pesquisar notícias...">
+      <button>🔍</button>
+    </div>
+  </nav>
+
+
+  <main class="container">
+
+    <!-- DATA -->
+    <p class="data">Hoje: <span id="dataAtual"></span></p>
+
+    <!-- NOTÍCIA DESTAQUE -->
+    <section class="destaque">
+      <img src="https://picsum.photos/1000/450">
+      <div class="texto-destaque">
+        <h2>Jovens apostam em cursos de tecnologia para garantir o futuro</h2>
+        <p>Áreas digitais crescem e se tornam as mais promissoras do mercado.</p>
+        <button>Ler mais</button>
+      </div>
+    </section>
+
+
+    <!-- ÚLTIMAS NOTÍCIAS -->
+    <h2 class="titulo-secao">🔥 Últimas notícias</h2>
+
+    <section class="grid">
+
+      <article class="card">
+        <img src="https://picsum.photos/300/200?1">
+        <h3>Apps ajudam nos estudos</h3>
+        <p>Ferramentas digitais melhoram a organização dos alunos.</p>
+        <button>Ler mais</button>
+      </article>
+
+      <article class="card">
+        <img src="https://picsum.photos/300/200?2">
+        <h3>Marketing digital cresce no Brasil</h3>
+        <p>Empresas buscam jovens criativos para redes sociais.</p>
+        <button>Ler mais</button>
+      </article>
+
+      <article class="card">
+        <img src="https://picsum.photos/300/200?3">
+        <h3>Escolas investem em tecnologia</h3>
+        <p>Laboratórios modernos melhoram o aprendizado.</p>
+        <button>Ler mais</button>
+      </article>
+
+      <article class="card">
+        <img src="https://picsum.photos/300/200?4">
+        <h3>Enem terá mudanças em 2026</h3>
+        <p>Novas regras prometem avaliação mais atualizada.</p>
+        <button>Ler mais</button>
+      </article>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    © 2026 • Portal Rosa News • Desenvolvido por Isabelli 💜
+  </footer>
+
+
+  <!-- SCRIPT DATA AUTOMÁTICA -->
+  <script>
+    const hoje = new Date();
+    document.getElementById("dataAtual").innerText =
+      hoje.toLocaleDateString("pt-BR");
+  </script>
+
+</body>
+</html>
